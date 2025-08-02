@@ -2,13 +2,11 @@
 
 import math
 
-primes = []
+primes = [2]
 
 def isPrime(Prime):
        if Prime<=1:
            return False
-       if Prime==2:
-           return True
        for ind in range(2,int(math.sqrt(Prime))+1):
            if Prime%ind==0:
                return False
